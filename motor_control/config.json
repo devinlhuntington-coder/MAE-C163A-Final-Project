@@ -1,0 +1,23 @@
+{
+  "port": null,
+  "baud": 1000000,
+
+  "joints": {
+    "joint1": {"id": 1},
+    "joint2": {"id": 2},
+    "joint3": {"id": 3},
+    "joint4": {"id": 4}
+  },
+  "gripper": {"enabled": false, "id": 5, "torque_percent": 35, "speed": 100},
+
+  "default_speed_deg_s": 15,
+  "max_speed_deg_s": 45,
+  "pwm_percent": 70,
+  "max_start_temp_c": 60,
+
+  "geometry_mm": {"d1": 69.76, "a1": 37.4, "a2": 75.0, "a3": 80.0, "G": null},
+  "min_tip_z_mm": 5,
+  "min_joint_z_mm": 30,
+
+  "task": {"pick": [100, -160, 10], "place": [100, 160, 10], "hover": 60, "place_wrist_deg": 30}
+}
